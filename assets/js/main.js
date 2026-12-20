@@ -48,8 +48,11 @@
     });
   }
 
-  /* ---- Tutup menu mobile setelah klik tautan ---------------- */
-  $$("#mainNav .nav-link").forEach(function (a) {
+  /* ---- Tutup menu mobile setelah klik tautan ----------------
+     Toggle dropdown Paket dikecualikan: kliknya harus membuka
+     dropdown, bukan menutup seluruh menu mobile. Item dropdown
+     tetap menutup menu setelah dipilih. */
+  $$("#mainNav .nav-link:not(.dropdown-toggle), #mainNav .dropdown-item").forEach(function (a) {
     a.addEventListener("click", function () {
       var el = $("#mainNav");
       if (el && el.classList.contains("show") && window.bootstrap) {

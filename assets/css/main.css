@@ -63,7 +63,7 @@
   --ox-slate-hi: #3e4e59;
   --ox-teal: #558097;
   --ox-sky: #9bc6db;
-  --ox-sage: #8ea6a8;
+  --ox-sage: #9db4b6;
   --ox-line: #443639;
   --ox-text: #f7f5f4;
   --ox-text2: #c8bdbe;
@@ -4199,4 +4199,45 @@ main .pkg-catalog-grid>[data-item-wrap],
   .gal-page .gallery-tabs{grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem}
   .gal-page .gallery-tabs .tab-pill[data-filter="perusahaan-komunitas"],
   .gal-page .gallery-tabs .tab-pill[data-filter="outbound"]{grid-column:1/-1}
+}
+
+/* Glitch mobile pasca-deploy (20 Des 2026): gutter g-5 detail
+   paket 2.5rem menimpa aturan mobile sehingga row melebar 4px
+   melewati container di tablet/mobile. Samakan 1.5rem. */
+@media(max-width:991.98px){
+  .pkg-detail .row.g-5{--bs-gutter-x:1.5rem}
+}
+/* Bullet swiper: area sentuh diperbesar tanpa mengubah ukuran
+   titik visualnya. */
+.swiper-pagination-bullet{position:relative}
+.swiper-pagination-bullet::after{content:"";position:absolute;inset:-10px}
+/* Kontras teks kecil kartu testimoni (audit PageSpeed). */
+.who small{color:#c9d4c5}
+
+/* Accessibility & agentic browsing (20 Des 2026): kontras teks
+   kecil, touch target, dan focus yang terlihat. Warna tetap
+   keluarga amber/sage yang sama, layout tidak dirombak. */
+.text-amber,.brand-text b em,.nav-ox .nav-link.active,.footer-title,.footer-contact i{color:var(--ox-amber-lt)!important}
+.pkg-foot small,.price span,.spec span:first-child,.footer-base,.footer-base p{color:#c9d4c5}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--ox-sky);outline-offset:3px}
+.footer-links{gap:.15rem}
+.footer-links a,.footer-contact a,.network-links a{display:inline-flex;align-items:center;min-height:32px;padding-block:.25rem}
+.social a{width:44px;height:44px}
+.btn-sm-ox{min-height:44px}
+.link-arrow,.crumbs a,.art-crumbs a,.about-lp .about-crumbs a{min-height:32px;align-items:center}
+.swiper-pagination-bullet{margin:0 8px!important}
+.swiper-pagination-bullet::after{inset:-12px}
+.swiper-button-prev,.swiper-button-next{width:44px!important;height:44px!important}
+@media(max-width:767.98px){.back-to-top{width:44px;height:44px}}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  .season::before{animation:none}
+}
+
+/* Dropdown Paket navbar mobile: tampil statis full-width di
+   dalam menu hamburger, item mudah disentuh. Desktop tetap. */
+@media(max-width:991.98px){
+  .site-header .nav-ox .dropdown-toggle{display:flex;align-items:center;justify-content:space-between;width:100%}
+  .site-header .navbar-nav .dropdown-menu{position:static;float:none;width:100%;margin:.35rem 0 .75rem;box-shadow:none}
+  .site-header .dropdown-item{display:flex;align-items:center;min-height:44px;padding:.65rem .8rem;white-space:normal}
 }
