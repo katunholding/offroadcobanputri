@@ -4251,3 +4251,61 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .fleet-card .chip,.team-card .chip,.ribbon,.float-badge,
 .flyer-logo-badge,.flyer-brand-pill,.collage figcaption{display:none!important}
 .collage figure::after{display:none!important}
+
+/* Button sortir katalog paket mobile: compact dan proporsional.
+   Tujuh kategori cukup dua baris rapi (3 + 4), lebar mengikuti
+   panjang label, lalu pencarian/filter tepat di bawahnya.
+   Hanya halaman paket (#pkgTabs); desktop/tablet tidak disentuh. */
+@media(max-width:575.98px){
+  .filter-bar:has(#pkgTabs){padding:.65rem 0}
+  #pkgTabs{
+    display:grid!important;
+    grid-template-columns:repeat(12,minmax(0,1fr));
+    grid-auto-flow:row;
+    gap:.4rem;
+    margin-bottom:.5rem!important;
+    padding-bottom:0;
+    overflow:visible!important;
+  }
+  #pkgTabs .tab-pill{
+    flex:none;
+    width:100%;
+    min-width:0;
+    min-height:44px;
+    padding:.4rem .3rem;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    white-space:normal;
+    font-size:.64rem;
+    line-height:1.2;
+    letter-spacing:.035em;
+  }
+  #pkgTabs .tab-pill:nth-child(1),
+  #pkgTabs .tab-pill:nth-child(3){grid-column:span 3}
+  #pkgTabs .tab-pill:nth-child(2){grid-column:span 6}
+  #pkgTabs .tab-pill:nth-child(n+4){grid-column:span 3}
+  .filter-bar:has(#pkgTabs) #routeSearch,
+  .filter-bar:has(#pkgTabs) .btn-filter-toggle{min-height:44px}
+  .filter-bar:has(#pkgTabs) .btn-filter-toggle{padding:.55rem .75rem}
+}
+
+/* Filter katalog paket mobile tidak sticky (20 Des 2026):
+   bar sortir ikut mengalir bersama halaman agar tidak menutupi
+   kartu saat scroll. Hanya halaman paket (#pkgTabs) di mobile;
+   tablet/desktop dan halaman galeri tidak disentuh. */
+@media(max-width:767.98px){
+  .filter-bar:has(#pkgTabs){
+    position:static;
+    top:auto;
+    transform:none;
+    backdrop-filter:none;
+    -webkit-backdrop-filter:none;
+    padding:.6rem 0;
+  }
+  .filter-bar:has(#pkgTabs).is-scrolled-down{
+    transform:none;
+    pointer-events:auto;
+  }
+}
