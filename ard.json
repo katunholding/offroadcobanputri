@@ -1,0 +1,27 @@
+{
+  "entries": [
+    {
+      "identifier": "urn:air:offroadcobanputri.com:website:llms",
+      "displayName": "Panduan Website Offroad Coban Putri",
+      "type": "text/markdown",
+      "url": "https://offroadcobanputri.com/llms.txt",
+      "description": "Ringkasan entity, harga mulai, fasilitas, batas klaim, dan tautan halaman utama, paket, serta artikel Offroad Coban Putri.",
+      "representativeQueries": [
+        "Berapa harga Offroad Coban Putri dan minimum pesertanya?",
+        "Paket offroad apa saja untuk perusahaan dan keluarga di Batu?",
+        "Bagaimana cara reservasi Offroad Coban Putri?"
+      ]
+    },
+    {
+      "identifier": "urn:air:offroadcobanputri.com:website:sitemap",
+      "displayName": "Sitemap Offroad Coban Putri",
+      "type": "application/xml",
+      "url": "https://offroadcobanputri.com/sitemap.xml",
+      "description": "Daftar URL canonical halaman website Offroad Coban Putri.",
+      "representativeQueries": [
+        "Halaman paket apa saja di website Offroad Coban Putri?",
+        "Artikel panduan apa saja yang tersedia?"
+      ]
+    }
+  ]
+}
