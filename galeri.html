@@ -58,43 +58,120 @@
     <link rel="stylesheet" href="assets/css/main.css" />
     <!-- Structured data -->
     <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "WebPage",
-        "name": "Galeri Offroad Coban Putri",
-        "description": "Galeri Fun Offroad, perusahaan dan komunitas, keluarga, picnic, team building, rafting, dan outbound Offroad Coban Putri Batu.",
-        "url": "https://offroadcobanputri.com/galeri",
-        "isPartOf": {
-          "@type": "WebSite",
-          "name": "Offroad Coban Putri",
-          "url": "https://offroadcobanputri.com/"
-        },
-        "about": {
-          "@type": "LocalBusiness",
-          "name": "Offroad Coban Putri",
-          "logo": "https://offroadcobanputri.com/assets/img/Logo-Offroad-Coban-Putri---Landscape-1200.webp",
-          "image": "https://offroadcobanputri.com/assets/img/Logo-Offroad-Coban-Putri---Landscape-1200.webp",
-          "sameAs": ["https://www.instagram.com/offroad_cobanputri/","https://www.threads.net/@offroad_cobanputri","https://www.youtube.com/@OffroadCobanPutri","https://www.tiktok.com/@offroadcobanputri","https://www.linkedin.com/company/offroadcobanputri/","https://www.facebook.com/offroadcobanputri"],
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "WebPage",
+    "ImageGallery"
+  ],
+  "name": "Galeri Offroad Coban Putri",
+  "description": "Galeri Fun Offroad, perusahaan dan komunitas, keluarga, picnic, team building, rafting, dan outbound Offroad Coban Putri Batu.",
+  "url": "https://offroadcobanputri.com/galeri",
+  "isPartOf": {
+    "@type": "WebSite",
+    "@id": "https://offroadcobanputri.com/#website",
+    "name": "Offroad Coban Putri",
+    "url": "https://offroadcobanputri.com/",
+    "inLanguage": "id-ID",
+    "publisher": {
+      "@id": "https://offroadcobanputri.com/#localbusiness"
+    }
+  },
+  "about": {
+    "@type": "LocalBusiness",
+    "@id": "https://offroadcobanputri.com/#localbusiness",
+    "name": "Offroad Coban Putri",
+    "description": "Operator Fun Offroad Land Rover dan Jeep 4x4 di Kawasan Wisata Coban Putri, Kota Batu, untuk perusahaan, komunitas, dan keluarga.",
+    "url": "https://offroadcobanputri.com/",
+    "logo": "https://offroadcobanputri.com/assets/img/Logo-Offroad-Coban-Putri---Landscape-1200.webp",
+    "image": "https://offroadcobanputri.com/assets/img/Offroad-Coban-Putri---01.webp",
+    "telephone": "+62-812-3398-9707",
+    "priceRange": "Rp85.000–Rp425.000",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Kawasan Wisata Coban Putri Jalur Lingkar Barat, Oro-Oro Ombo, Kec. Batu",
+      "addressLocality": "Kota Batu",
+      "addressRegion": "Jawa Timur",
+      "postalCode": "65316",
+      "addressCountry": "ID"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": -7.91,
+      "longitude": 112.5287
+    },
+    "hasMap": "https://www.google.com/maps?q=-7.9100,112.5287",
+    "areaServed": [
+      "Kota Batu",
+      "Malang",
+      "Mojokerto (Trawas dan Pacet)",
+      "Bromo"
+    ],
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "08:00",
+      "closes": "17:00"
+    },
+    "contactPoint": {
+      "@type": "ContactPoint",
       "telephone": "+62-812-3398-9707",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "Kawasan Wisata Coban Putri Jalur Lingkar Barat, Oro-Oro Ombo, Kec. Batu",
-            "addressLocality": "Kota Batu",
-            "addressRegion": "Jawa Timur",
-            "postalCode": "65316",
-            "addressCountry": "ID"
-          },
-          "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": -7.9100,
-            "longitude": 112.5287
-          },
-          "hasMap": "https://www.google.com/maps?q=-7.9100,112.5287",
-          "areaServed": ["Kota Batu", "Malang", "Mojokerto (Trawas dan Pacet)", "Bromo"]
-        }
-      }
-    </script>
-  </head>
+      "contactType": "reservations",
+      "areaServed": "ID",
+      "availableLanguage": [
+        "id"
+      ]
+    },
+    "sameAs": [
+      "https://www.instagram.com/offroad_cobanputri/",
+      "https://www.threads.net/@offroad_cobanputri",
+      "https://www.linkedin.com/company/offroadcobanputri/",
+      "https://www.youtube.com/@OffroadCobanPutri",
+      "https://www.tiktok.com/@offroadcobanputri",
+      "https://www.facebook.com/offroadcobanputri"
+    ]
+  },
+  "@id": "https://offroadcobanputri.com/galeri#webpage",
+  "inLanguage": "id-ID",
+  "publisher": {
+    "@id": "https://offroadcobanputri.com/#localbusiness"
+  },
+  "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://offroadcobanputri.com/assets/img/paket/Offroad-Coban-Putri-03.webp"
+  }
+}
+</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "@id": "https://offroadcobanputri.com/galeri#breadcrumb",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Beranda",
+      "item": "https://offroadcobanputri.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Galeri",
+      "item": "https://offroadcobanputri.com/galeri"
+    }
+  ]
+}
+</script>
+</head>
 
   <body class="pkg-page gal-page">
     <a class="skip-link" href="#main">Lewati ke konten utama</a>
@@ -117,7 +194,7 @@
             aria-expanded="false"
             aria-label="Buka menu"
           >
-            <i class="bi bi-list"></i>
+            <i class="bi bi-list" aria-hidden="true"></i>
           </button>
           <div class="collapse navbar-collapse" id="mainNav">
             <ul class="navbar-nav nav-ox mx-lg-auto">
@@ -131,7 +208,7 @@
               <li class="nav-item"><a class="nav-link" href="kontak-reservasi.html">Kontak</a></li>
             </ul>
             <a class="btn-ox btn-amber btn-sm-ox" href="kontak-reservasi.html#booking-form"
-              ><i class="bi bi-calendar-check"></i>Booking</a
+              ><i class="bi bi-calendar-check" aria-hidden="true"></i>Booking</a
             >
           </div>
         </div>
@@ -142,7 +219,7 @@
         <nav aria-label="Breadcrumb">
           <ol class="crumbs">
             <li>
-              <a href="index.html"><i class="bi bi-house-door"></i>Beranda</a>
+              <a href="index.html"><i class="bi bi-house-door" aria-hidden="true"></i>Beranda</a>
             </li>
             <li aria-current="page">Galeri</li>
           </ol>
@@ -201,10 +278,10 @@
                 <span class="media"><img src="assets/img/galeri/Offroad-Coban-Putri-04.webp" alt="Rombongan perusahaan dan komunitas melambaikan tangan dari Land Rover oranye Fun Offroad Coban Putri" loading="lazy" decoding="async" width="1200" height="800" /><span class="chip chip-dark">Perusahaan &amp; Komunitas</span></span>
               </button>
               <div class="g-info">
-                <small><i class="bi bi-tag-fill"></i>Offroad Perusahaan dan Komunitas</small>
+                <small><i class="bi bi-tag-fill" aria-hidden="true"></i>Offroad Perusahaan dan Komunitas</small>
                 <h3>Rombongan melambaikan tangan dari Land Rover oranye di jalur hutan.</h3>
                 <p>Kebersamaan peserta perusahaan dan komunitas selama Fun Offroad Coban Putri.</p>
-                <div class="g-meta"><span>Perusahaan &amp; Komunitas</span><a class="g-link" href="paket/offroad-perusahaan-komunitas-batu.html">Offroad Perusahaan &amp; Komunitas <i class="bi bi-arrow-right"></i></a></div>
+                <div class="g-meta"><span>Perusahaan &amp; Komunitas</span><a class="g-link" href="paket/offroad-perusahaan-komunitas-batu.html">Offroad Perusahaan &amp; Komunitas <i class="bi bi-arrow-right" aria-hidden="true"></i></a></div>
               </div>
             </article>
             <article class="g-card" data-cat="perusahaan-komunitas fun-offroad team-building" style="--ar: 3/2">
@@ -212,10 +289,10 @@
                 <span class="media"><img src="assets/img/paket/Offroad-Coban-Putri-03.webp" alt="Rombongan perusahaan dan komunitas naik Land Rover Fun Offroad Coban Putri di hutan pinus" loading="lazy" decoding="async" width="1200" height="800" /><span class="chip chip-dark">Perusahaan &amp; Komunitas</span></span>
               </button>
               <div class="g-info">
-                <small><i class="bi bi-tag-fill"></i>Offroad Perusahaan dan Komunitas</small>
+                <small><i class="bi bi-tag-fill" aria-hidden="true"></i>Offroad Perusahaan dan Komunitas</small>
                 <h3>Rombongan naik Land Rover menyusuri jalur hutan pinus Coban Putri.</h3>
                 <p>Paket grup untuk perusahaan dan komunitas dengan driver merangkap guide.</p>
-                <div class="g-meta"><span>Perusahaan &amp; Komunitas</span><a class="g-link" href="paket/offroad-perusahaan-komunitas-batu.html">Offroad Perusahaan &amp; Komunitas <i class="bi bi-arrow-right"></i></a></div>
+                <div class="g-meta"><span>Perusahaan &amp; Komunitas</span><a class="g-link" href="paket/offroad-perusahaan-komunitas-batu.html">Offroad Perusahaan &amp; Komunitas <i class="bi bi-arrow-right" aria-hidden="true"></i></a></div>
               </div>
             </article>
             <article class="g-card" data-cat="fun-offroad keluarga" style="--ar: 3/2">
@@ -223,10 +300,10 @@
                 <span class="media"><img src="assets/img/paket/Offroad-Coban-Putri-02.webp" alt="Land Rover kuning Fun Offroad Coban Putri di jalur hutan pinus Kota Batu" loading="lazy" decoding="async" width="1200" height="800" /><span class="chip chip-dark">Fun Offroad</span></span>
               </button>
               <div class="g-info">
-                <small><i class="bi bi-tag-fill"></i>Fun Offroad Coban Putri</small>
+                <small><i class="bi bi-tag-fill" aria-hidden="true"></i>Fun Offroad Coban Putri</small>
                 <h3>Land Rover kuning melintasi jalur hutan pinus menuju kawasan Coban Putri.</h3>
                 <p>Rute hutan pinus, sungai, dan double track untuk rombongan kecil maupun grup.</p>
-                <div class="g-meta"><span>Fun Offroad</span><a class="g-link" href="paket/offroad-coban-putri.html">Paket Offroad Coban Putri <i class="bi bi-arrow-right"></i></a></div>
+                <div class="g-meta"><span>Fun Offroad</span><a class="g-link" href="paket/offroad-coban-putri.html">Paket Offroad Coban Putri <i class="bi bi-arrow-right" aria-hidden="true"></i></a></div>
               </div>
             </article>
             <article class="g-card" data-cat="picnic keluarga fun-offroad" style="--ar: 3/2">
@@ -234,10 +311,10 @@
                 <span class="media"><img src="assets/img/paket/Paket-Picnic-Camping-Coban-Putri-02.webp" alt="Peserta paket Offroad dan picnic camping di dekat tenda dan air terjun Coban Putri" loading="lazy" decoding="async" width="840" height="560" /><span class="chip chip-dark">Picnic</span></span>
               </button>
               <div class="g-info">
-                <small><i class="bi bi-tag-fill"></i>Offroad dan Picnic Camping</small>
+                <small><i class="bi bi-tag-fill" aria-hidden="true"></i>Offroad dan Picnic Camping</small>
                 <h3>Peserta bersantai dengan set picnic dan tenda di kawasan Coban Putri.</h3>
                 <p>Kombinasi Fun Offroad dan picnic untuk keluarga atau rombongan kecil.</p>
-                <div class="g-meta"><span>Picnic</span><a class="g-link" href="paket/offroad-picnic-coban-putri.html">Offroad + Picnic <i class="bi bi-arrow-right"></i></a></div>
+                <div class="g-meta"><span>Picnic</span><a class="g-link" href="paket/offroad-picnic-coban-putri.html">Offroad + Picnic <i class="bi bi-arrow-right" aria-hidden="true"></i></a></div>
               </div>
             </article>
             <article class="g-card" data-cat="fun-offroad keluarga perusahaan-komunitas" style="--ar: 3/2">
@@ -245,10 +322,10 @@
                 <span class="media"><img src="assets/img/Offroad-Coban-Putri---02.webp" alt="Land Rover membawa peserta Fun Offroad melintasi sungai di Coban Putri" loading="lazy" decoding="async"  width="1044" height="696" /><span class="chip chip-dark">Fun Offroad</span></span>
               </button>
               <div class="g-info">
-                <small><i class="bi bi-tag-fill"></i>Fun Offroad Coban Putri</small>
+                <small><i class="bi bi-tag-fill" aria-hidden="true"></i>Fun Offroad Coban Putri</small>
                 <h3>Land Rover melintasi jalur sungai dan hutan pinus Coban Putri.</h3>
                 <p>Rute sungai, hutan pinus, dan double track menjadi pengalaman utama paket ini.</p>
-                <div class="g-meta"><span>Fun Offroad</span><a class="g-link" href="paket/offroad-coban-putri.html">Paket Offroad Coban Putri <i class="bi bi-arrow-right"></i></a></div>
+                <div class="g-meta"><span>Fun Offroad</span><a class="g-link" href="paket/offroad-coban-putri.html">Paket Offroad Coban Putri <i class="bi bi-arrow-right" aria-hidden="true"></i></a></div>
               </div>
             </article>
             <article class="g-card" data-cat="fun-offroad keluarga perusahaan-komunitas" style="--ar: 3/2">
@@ -256,10 +333,10 @@
                 <span class="media"><img src="assets/img/Offroad-Coban-Putri---01.webp" alt="Jeep 4x4 membawa peserta di jalur hutan pinus Coban Putri" loading="lazy" decoding="async"  width="1200" height="800" /><span class="chip chip-dark">Fun Offroad</span></span>
               </button>
               <div class="g-info">
-                <small><i class="bi bi-tag-fill"></i>Jeep 4x4 di Hutan Pinus</small>
+                <small><i class="bi bi-tag-fill" aria-hidden="true"></i>Jeep 4x4 di Hutan Pinus</small>
                 <h3>Peserta menikmati jalur hutan pinus dengan kendaraan 4x4.</h3>
                 <p>Pilihan ini cocok untuk rombongan kecil maupun grup perusahaan dan komunitas.</p>
-                <div class="g-meta"><span>Fun Offroad</span><a class="g-link" href="paket/offroad-keluarga-coban-putri.html">Paket Offroad Keluarga <i class="bi bi-arrow-right"></i></a></div>
+                <div class="g-meta"><span>Fun Offroad</span><a class="g-link" href="paket/offroad-keluarga-coban-putri.html">Paket Offroad Keluarga <i class="bi bi-arrow-right" aria-hidden="true"></i></a></div>
               </div>
             </article>
             <article class="g-card" data-cat="fun-offroad perusahaan-komunitas" style="--ar: 16/9">
@@ -267,10 +344,10 @@
                 <span class="media"><img src="assets/img/background-offroad.webp" alt="Dua kendaraan 4x4 melintasi jalur tanah dan lumpur" loading="lazy" decoding="async"  width="1376" height="768" /><span class="chip chip-dark">Fun Offroad</span></span>
               </button>
               <div class="g-info">
-                <small><i class="bi bi-tag-fill"></i>Konvoi 4x4 untuk Rombongan</small>
+                <small><i class="bi bi-tag-fill" aria-hidden="true"></i>Konvoi 4x4 untuk Rombongan</small>
                 <h3>Konvoi kendaraan 4x4 menyusuri jalur tanah di kawasan hutan.</h3>
                 <p>Format konvoi memudahkan perusahaan dan komunitas bergerak dalam satu rombongan.</p>
-                <div class="g-meta"><span>Fun Offroad</span><a class="g-link" href="paket/offroad-perusahaan-komunitas-batu.html">Offroad Perusahaan & Komunitas <i class="bi bi-arrow-right"></i></a></div>
+                <div class="g-meta"><span>Fun Offroad</span><a class="g-link" href="paket/offroad-perusahaan-komunitas-batu.html">Offroad Perusahaan & Komunitas <i class="bi bi-arrow-right" aria-hidden="true"></i></a></div>
               </div>
             </article>
             <article class="g-card" data-cat="fun-offroad perusahaan-komunitas" style="--ar: 16/9">
@@ -278,10 +355,10 @@
                 <span class="media"><img src="assets/img/paket/paket_fun_offroad_track_mud_forest_batu.webp" alt="Kendaraan 4x4 melintasi jalur lumpur di hutan" loading="lazy" decoding="async"  width="1376" height="768" /><span class="chip chip-dark">Fun Offroad</span></span>
               </button>
               <div class="g-info">
-                <small><i class="bi bi-tag-fill"></i>Jalur Lumpur Hutan Pinus</small>
+                <small><i class="bi bi-tag-fill" aria-hidden="true"></i>Jalur Lumpur Hutan Pinus</small>
                 <h3>Kendaraan 4x4 melewati jalur tanah basah di tengah hutan.</h3>
                 <p>Driver merangkap guide mendampingi peserta selama perjalanan.</p>
-                <div class="g-meta"><span>Fun Offroad</span><a class="g-link" href="paket/offroad-coban-putri.html">Paket Offroad Coban Putri <i class="bi bi-arrow-right"></i></a></div>
+                <div class="g-meta"><span>Fun Offroad</span><a class="g-link" href="paket/offroad-coban-putri.html">Paket Offroad Coban Putri <i class="bi bi-arrow-right" aria-hidden="true"></i></a></div>
               </div>
             </article>
             <article class="g-card" data-cat="perusahaan-komunitas team-building fun-offroad" style="--ar: 16/9">
@@ -289,10 +366,10 @@
                 <span class="media"><img src="assets/img/paket/paket_perusahaan_komunitas_offroad.webp" alt="Dua kendaraan 4x4 menyusuri jalan tanah untuk rombongan perusahaan" loading="lazy" decoding="async"  width="1376" height="768" /><span class="chip chip-dark">Perusahaan & Komunitas</span></span>
               </button>
               <div class="g-info">
-                <small><i class="bi bi-tag-fill"></i>Offroad untuk Perusahaan dan Komunitas</small>
+                <small><i class="bi bi-tag-fill" aria-hidden="true"></i>Offroad untuk Perusahaan dan Komunitas</small>
                 <h3>Rombongan perusahaan atau komunitas dapat menggabungkan offroad dengan kegiatan kelompok.</h3>
                 <p>Minimum grup dan susunan acara dapat disesuaikan dengan kebutuhan panitia.</p>
-                <div class="g-meta"><span>Perusahaan & Komunitas</span><a class="g-link" href="paket/offroad-perusahaan-komunitas-batu.html">Offroad Perusahaan & Komunitas <i class="bi bi-arrow-right"></i></a></div>
+                <div class="g-meta"><span>Perusahaan & Komunitas</span><a class="g-link" href="paket/offroad-perusahaan-komunitas-batu.html">Offroad Perusahaan & Komunitas <i class="bi bi-arrow-right" aria-hidden="true"></i></a></div>
               </div>
             </article>
             <article class="g-card" data-cat="team-building outbound perusahaan-komunitas" style="--ar: 16/9">
@@ -300,10 +377,10 @@
                 <span class="media"><img src="assets/img/galeri/arena_outbound_team_building.webp" alt="Arena permainan outbound dan team building di lapangan terbuka" loading="lazy" decoding="async"  width="1376" height="768" /><span class="chip chip-dark">Team Building</span></span>
               </button>
               <div class="g-info">
-                <small><i class="bi bi-tag-fill"></i>Arena Outbound dan Team Building</small>
+                <small><i class="bi bi-tag-fill" aria-hidden="true"></i>Arena Outbound dan Team Building</small>
                 <h3>Area terbuka disiapkan untuk permainan kelompok dan problem solving.</h3>
                 <p>Kegiatan dapat dipadukan dengan Fun Offroad untuk acara perusahaan.</p>
-                <div class="g-meta"><span>Team Building</span><a class="g-link" href="paket/offroad-team-building-batu.html">Offroad + Team Building <i class="bi bi-arrow-right"></i></a></div>
+                <div class="g-meta"><span>Team Building</span><a class="g-link" href="paket/offroad-team-building-batu.html">Offroad + Team Building <i class="bi bi-arrow-right" aria-hidden="true"></i></a></div>
               </div>
             </article>
             <article class="g-card" data-cat="outbound team-building perusahaan-komunitas" style="--ar: 4/3">
@@ -311,10 +388,10 @@
                 <span class="media"><img src="assets/img/galeri/penutupan_outbound_perusahaan.webp" alt="Podium dan hadiah penutupan kegiatan outbound perusahaan" loading="lazy" decoding="async"  width="1200" height="896" /><span class="chip chip-dark">Outbound</span></span>
               </button>
               <div class="g-info">
-                <small><i class="bi bi-tag-fill"></i>Penutupan Outbound Perusahaan</small>
+                <small><i class="bi bi-tag-fill" aria-hidden="true"></i>Penutupan Outbound Perusahaan</small>
                 <h3>Sesi penutupan menjadi momen apresiasi bagi kelompok peserta.</h3>
                 <p>Format outbound dapat disesuaikan untuk gathering perusahaan dan komunitas.</p>
-                <div class="g-meta"><span>Outbound</span><a class="g-link" href="paket/offroad-perusahaan-komunitas-batu.html">Offroad Perusahaan & Komunitas <i class="bi bi-arrow-right"></i></a></div>
+                <div class="g-meta"><span>Outbound</span><a class="g-link" href="paket/offroad-perusahaan-komunitas-batu.html">Offroad Perusahaan & Komunitas <i class="bi bi-arrow-right" aria-hidden="true"></i></a></div>
               </div>
             </article>
             <article class="g-card" data-cat="team-building outbound fun-offroad perusahaan-komunitas" style="--ar: 16/9">
@@ -322,10 +399,10 @@
                 <span class="media"><img src="assets/img/blog/simulasi_tantangan_outdoor_team_building.webp" alt="Kendaraan 4x4 melewati tantangan jalur berbatu" loading="lazy" decoding="async"  width="1376" height="768" /><span class="chip chip-dark">Team Building</span></span>
               </button>
               <div class="g-info">
-                <small><i class="bi bi-tag-fill"></i>Tantangan Outdoor untuk Tim</small>
+                <small><i class="bi bi-tag-fill" aria-hidden="true"></i>Tantangan Outdoor untuk Tim</small>
                 <h3>Tantangan jalur memberi pengalaman bersama yang berbeda dari kegiatan indoor.</h3>
                 <p>Kombinasi offroad dan team building tersedia untuk grup minimum 30 orang.</p>
-                <div class="g-meta"><span>Team Building</span><a class="g-link" href="paket/offroad-team-building-batu.html">Offroad + Team Building <i class="bi bi-arrow-right"></i></a></div>
+                <div class="g-meta"><span>Team Building</span><a class="g-link" href="paket/offroad-team-building-batu.html">Offroad + Team Building <i class="bi bi-arrow-right" aria-hidden="true"></i></a></div>
               </div>
             </article>
             <article class="g-card" data-cat="keluarga picnic" style="--ar: 3/2">
@@ -333,10 +410,10 @@
                 <span class="media"><img src="assets/img/Paket-Picnic-Camping-Coban-Putri---01.webp" alt="Keluarga picnic di dekat tenda dan air terjun Coban Putri" loading="lazy" decoding="async"  width="1200" height="800" /><span class="chip chip-dark">Picnic</span></span>
               </button>
               <div class="g-info">
-                <small><i class="bi bi-tag-fill"></i>Offroad + Picnic Coban Putri</small>
+                <small><i class="bi bi-tag-fill" aria-hidden="true"></i>Offroad + Picnic Coban Putri</small>
                 <h3>Peserta bersantai dengan set picnic di kawasan Coban Putri.</h3>
                 <p>Paket picnic tersedia untuk rombongan kecil minimum 5 orang.</p>
-                <div class="g-meta"><span>Picnic</span><a class="g-link" href="paket/offroad-picnic-coban-putri.html">Offroad + Picnic <i class="bi bi-arrow-right"></i></a></div>
+                <div class="g-meta"><span>Picnic</span><a class="g-link" href="paket/offroad-picnic-coban-putri.html">Offroad + Picnic <i class="bi bi-arrow-right" aria-hidden="true"></i></a></div>
               </div>
             </article>
             <article class="g-card" data-cat="picnic keluarga fun-offroad" style="--ar: 3/2">
@@ -344,10 +421,10 @@
                 <span class="media"><img src="assets/img/Fun-Offroad-Camping-Coban-Putri---01.webp" alt="Peserta picnic bersama Land Rover kuning di area hijau Coban Putri" loading="lazy" decoding="async"  width="1200" height="800" /><span class="chip chip-dark">Picnic</span></span>
               </button>
               <div class="g-info">
-                <small><i class="bi bi-tag-fill"></i>Picnic Santai setelah Offroad</small>
+                <small><i class="bi bi-tag-fill" aria-hidden="true"></i>Picnic Santai setelah Offroad</small>
                 <h3>Momen santai bersama rombongan setelah menyusuri jalur offroad.</h3>
                 <p>Pilihan ini cocok untuk keluarga dan rombongan kecil yang ingin suasana lebih tenang.</p>
-                <div class="g-meta"><span>Picnic</span><a class="g-link" href="paket/offroad-picnic-coban-putri.html">Offroad + Picnic <i class="bi bi-arrow-right"></i></a></div>
+                <div class="g-meta"><span>Picnic</span><a class="g-link" href="paket/offroad-picnic-coban-putri.html">Offroad + Picnic <i class="bi bi-arrow-right" aria-hidden="true"></i></a></div>
               </div>
             </article>
             <article class="g-card" data-cat="keluarga picnic" style="--ar: 16/9">
@@ -355,10 +432,10 @@
                 <span class="media"><img src="assets/img/paket/paket_keluarga_coban_putri.webp" alt="Tenda camping keluarga dengan kendaraan 4x4 di hutan pinus" loading="lazy" decoding="async"  width="1376" height="768" /><span class="chip chip-dark">Keluarga</span></span>
               </button>
               <div class="g-info">
-                <small><i class="bi bi-tag-fill"></i>Camping dan Picnic Keluarga</small>
+                <small><i class="bi bi-tag-fill" aria-hidden="true"></i>Camping dan Picnic Keluarga</small>
                 <h3>Suasana camping keluarga di area terbuka dengan kendaraan 4x4.</h3>
                 <p>Tim reservasi akan membantu memilih paket camping atau picnic yang sesuai sebelum pemesanan.</p>
-                <div class="g-meta"><span>Keluarga</span><a class="g-link" href="paket/offroad-keluarga-coban-putri.html">Paket Offroad Keluarga <i class="bi bi-arrow-right"></i></a></div>
+                <div class="g-meta"><span>Keluarga</span><a class="g-link" href="paket/offroad-keluarga-coban-putri.html">Paket Offroad Keluarga <i class="bi bi-arrow-right" aria-hidden="true"></i></a></div>
               </div>
             </article>
             <article class="g-card" data-cat="keluarga picnic" style="--ar: 4/3">
@@ -366,10 +443,10 @@
                 <span class="media"><img src="assets/img/galeri/camping_keluarga_coban_putri.webp" alt="Area camping malam hari dengan kendaraan 4x4 dan api unggun" loading="lazy" decoding="async"  width="1200" height="896" /><span class="chip chip-dark">Keluarga</span></span>
               </button>
               <div class="g-info">
-                <small><i class="bi bi-tag-fill"></i>Suasana Camping Rombongan</small>
+                <small><i class="bi bi-tag-fill" aria-hidden="true"></i>Suasana Camping Rombongan</small>
                 <h3>Area camping menjadi pilihan suasana santai untuk keluarga atau komunitas.</h3>
                 <p>Outbound + Camping di Kota Batu, Malang, dan Mojokerto (Trawas & Pacet khusus outbound) mulai Rp185.000/orang minimum 20 peserta. Venue camping di Batu diutamakan Payung Pinus dan Coban Putri, Coban Rondo untuk rombongan besar.</p>
-                <div class="g-meta"><span>Keluarga</span><a class="g-link" href="paket/offroad-keluarga-coban-putri.html">Paket Offroad Keluarga <i class="bi bi-arrow-right"></i></a></div>
+                <div class="g-meta"><span>Keluarga</span><a class="g-link" href="paket/offroad-keluarga-coban-putri.html">Paket Offroad Keluarga <i class="bi bi-arrow-right" aria-hidden="true"></i></a></div>
               </div>
             </article>
             <article class="g-card" data-cat="rafting fun-offroad perusahaan-komunitas" style="--ar: 16/9">
@@ -377,10 +454,10 @@
                 <span class="media"><img src="assets/img/paket/paket_offroad_rafting.webp" alt="Perahu rafting di sungai dengan kendaraan 4x4 di tepi jalur" loading="lazy" decoding="async"  width="1376" height="768" /><span class="chip chip-dark">Rafting</span></span>
               </button>
               <div class="g-info">
-                <small><i class="bi bi-tag-fill"></i>Offroad + Rafting</small>
+                <small><i class="bi bi-tag-fill" aria-hidden="true"></i>Offroad + Rafting</small>
                 <h3>Kombinasi jalur offroad dan rafting untuk rombongan yang ingin dua aktivitas dalam satu acara.</h3>
                 <p>Paket grup Offroad + Rafting mulai Rp425.000/orang minimum 20 pax.</p>
-                <div class="g-meta"><span>Rafting</span><a class="g-link" href="paket/offroad-rafting.html">Paket Offroad + Rafting <i class="bi bi-arrow-right"></i></a></div>
+                <div class="g-meta"><span>Rafting</span><a class="g-link" href="paket/offroad-rafting.html">Paket Offroad + Rafting <i class="bi bi-arrow-right" aria-hidden="true"></i></a></div>
               </div>
             </article>
             <article class="g-card" data-cat="rafting perusahaan-komunitas keluarga" style="--ar: 3/4">
@@ -388,10 +465,10 @@
                 <span class="media"><img src="assets/img/galeri/rafting_rombongan.webp" alt="Perahu rafting melewati jeram sungai" loading="lazy" decoding="async"  width="896" height="1200" /><span class="chip chip-dark">Rafting</span></span>
               </button>
               <div class="g-info">
-                <small><i class="bi bi-tag-fill"></i>Rafting untuk Rombongan</small>
+                <small><i class="bi bi-tag-fill" aria-hidden="true"></i>Rafting untuk Rombongan</small>
                 <h3>Perahu rafting menyusuri jeram sungai sebagai aktivitas tambahan rombongan.</h3>
                 <p>Rafting area Kota Batu–Malang di Sungai Brantas sekitar 10–12 km Grade II–III dengan guide per perahu dan rescue team.</p>
-                <div class="g-meta"><span>Rafting</span><a class="g-link" href="paket/offroad-rafting.html">Paket Offroad + Rafting <i class="bi bi-arrow-right"></i></a></div>
+                <div class="g-meta"><span>Rafting</span><a class="g-link" href="paket/offroad-rafting.html">Paket Offroad + Rafting <i class="bi bi-arrow-right" aria-hidden="true"></i></a></div>
               </div>
             </article>
             <article class="g-card" data-cat="fun-offroad perusahaan-komunitas" style="--ar: 4/3">
@@ -399,10 +476,10 @@
                 <span class="media"><img src="assets/img/galeri/konvoi_offroad_jalur_hutan.webp" alt="Konvoi kendaraan 4x4 di jalur hutan berlumpur" loading="lazy" decoding="async"  width="1200" height="896" /><span class="chip chip-dark">Fun Offroad</span></span>
               </button>
               <div class="g-info">
-                <small><i class="bi bi-tag-fill"></i>Konvoi Jalur Hutan</small>
+                <small><i class="bi bi-tag-fill" aria-hidden="true"></i>Konvoi Jalur Hutan</small>
                 <h3>Kendaraan 4x4 bergerak beriringan melalui jalur hutan.</h3>
                 <p>Dokumentasi foto termasuk dalam paket dasar Fun Offroad.</p>
-                <div class="g-meta"><span>Fun Offroad</span><a class="g-link" href="paket/offroad-coban-putri.html">Paket Offroad Coban Putri <i class="bi bi-arrow-right"></i></a></div>
+                <div class="g-meta"><span>Fun Offroad</span><a class="g-link" href="paket/offroad-coban-putri.html">Paket Offroad Coban Putri <i class="bi bi-arrow-right" aria-hidden="true"></i></a></div>
               </div>
             </article>
             <article class="g-card" data-cat="fun-offroad keluarga" style="--ar: 3/2">
@@ -410,10 +487,10 @@
                 <span class="media"><img src="assets/img/galeri/Offroad-Coban-Putri-20.webp" alt="Land Rover kuning berhenti di tepi kolam air terjun Coban Putri" loading="lazy" decoding="async" width="984" height="656" /><span class="chip chip-dark">Fun Offroad</span></span>
               </button>
               <div class="g-info">
-                <small><i class="bi bi-tag-fill"></i>Fun Offroad Coban Putri</small>
+                <small><i class="bi bi-tag-fill" aria-hidden="true"></i>Fun Offroad Coban Putri</small>
                 <h3>Land Rover kuning berhenti di tepi kolam air terjun Coban Putri.</h3>
                 <p>Finish rute di kawasan air terjun Coban Putri, Kota Batu.</p>
-                <div class="g-meta"><span>Fun Offroad</span><a class="g-link" href="paket/offroad-coban-putri.html">Paket Offroad Coban Putri <i class="bi bi-arrow-right"></i></a></div>
+                <div class="g-meta"><span>Fun Offroad</span><a class="g-link" href="paket/offroad-coban-putri.html">Paket Offroad Coban Putri <i class="bi bi-arrow-right" aria-hidden="true"></i></a></div>
               </div>
             </article>
             <article class="g-card" data-cat="fun-offroad keluarga perusahaan-komunitas" style="--ar: 3/2">
@@ -421,10 +498,10 @@
                 <span class="media"><img src="assets/img/galeri/Offroad-Coban-Putri-21.webp" alt="Kendaraan 4x4 di tepi kolam dengan latar air terjun Coban Putri" loading="lazy" decoding="async" width="1200" height="800" /><span class="chip chip-dark">Fun Offroad</span></span>
               </button>
               <div class="g-info">
-                <small><i class="bi bi-tag-fill"></i>Fun Offroad Coban Putri</small>
+                <small><i class="bi bi-tag-fill" aria-hidden="true"></i>Fun Offroad Coban Putri</small>
                 <h3>Kendaraan 4x4 di tepi kolam dengan latar air terjun Coban Putri.</h3>
                 <p>Pemandangan air terjun menjadi penutup rute Fun Offroad Coban Putri.</p>
-                <div class="g-meta"><span>Fun Offroad</span><a class="g-link" href="paket/offroad-keluarga-coban-putri.html">Paket Offroad Keluarga <i class="bi bi-arrow-right"></i></a></div>
+                <div class="g-meta"><span>Fun Offroad</span><a class="g-link" href="paket/offroad-keluarga-coban-putri.html">Paket Offroad Keluarga <i class="bi bi-arrow-right" aria-hidden="true"></i></a></div>
               </div>
             </article>
             <article class="g-card" data-cat="fun-offroad perusahaan-komunitas" style="--ar: 3/2">
@@ -432,10 +509,10 @@
                 <span class="media"><img src="assets/img/galeri/Offroad-Coban-Putri-18.webp" alt="Land Rover kuning melintasi aliran sungai di hutan pinus Coban Putri" loading="lazy" decoding="async" width="996" height="664" /><span class="chip chip-dark">Fun Offroad</span></span>
               </button>
               <div class="g-info">
-                <small><i class="bi bi-tag-fill"></i>Fun Offroad Coban Putri</small>
+                <small><i class="bi bi-tag-fill" aria-hidden="true"></i>Fun Offroad Coban Putri</small>
                 <h3>Land Rover kuning melintasi aliran sungai di hutan pinus Coban Putri.</h3>
                 <p>Jalur sungai dan hutan pinus dilalui dengan driver merangkap guide.</p>
-                <div class="g-meta"><span>Fun Offroad</span><a class="g-link" href="paket/offroad-coban-putri.html">Paket Offroad Coban Putri <i class="bi bi-arrow-right"></i></a></div>
+                <div class="g-meta"><span>Fun Offroad</span><a class="g-link" href="paket/offroad-coban-putri.html">Paket Offroad Coban Putri <i class="bi bi-arrow-right" aria-hidden="true"></i></a></div>
               </div>
             </article>
             <article class="g-card" data-cat="fun-offroad perusahaan-komunitas team-building" style="--ar: 3/2">
@@ -443,10 +520,10 @@
                 <span class="media"><img src="assets/img/galeri/Offroad-Coban-Putri-19.webp" alt="Konvoi dua Land Rover kuning menyusuri sungai di hutan pinus" loading="lazy" decoding="async" width="1200" height="800" /><span class="chip chip-dark">Perusahaan &amp; Komunitas</span></span>
               </button>
               <div class="g-info">
-                <small><i class="bi bi-tag-fill"></i>Perusahaan &amp; Komunitas Coban Putri</small>
+                <small><i class="bi bi-tag-fill" aria-hidden="true"></i>Perusahaan &amp; Komunitas Coban Putri</small>
                 <h3>Konvoi dua Land Rover kuning menyusuri sungai di hutan pinus.</h3>
                 <p>Konvoi rombongan perusahaan dan komunitas di jalur Coban Putri.</p>
-                <div class="g-meta"><span>Perusahaan &amp; Komunitas</span><a class="g-link" href="paket/offroad-perusahaan-komunitas-batu.html">Offroad Perusahaan &amp; Komunitas <i class="bi bi-arrow-right"></i></a></div>
+                <div class="g-meta"><span>Perusahaan &amp; Komunitas</span><a class="g-link" href="paket/offroad-perusahaan-komunitas-batu.html">Offroad Perusahaan &amp; Komunitas <i class="bi bi-arrow-right" aria-hidden="true"></i></a></div>
               </div>
             </article>
             <article class="g-card" data-cat="fun-offroad perusahaan-komunitas" style="--ar: 3/2">
@@ -454,10 +531,10 @@
                 <span class="media"><img src="assets/img/galeri/Offroad-Coban-Putri-12.webp" alt="Kendaraan 4x4 menerjang genangan lumpur di jalur hutan" loading="lazy" decoding="async" width="1020" height="680" /><span class="chip chip-dark">Fun Offroad</span></span>
               </button>
               <div class="g-info">
-                <small><i class="bi bi-tag-fill"></i>Fun Offroad Coban Putri</small>
+                <small><i class="bi bi-tag-fill" aria-hidden="true"></i>Fun Offroad Coban Putri</small>
                 <h3>Kendaraan 4x4 menerjang genangan lumpur di jalur hutan.</h3>
                 <p>Sensasi jalur basah tetap didampingi driver yang paham medan.</p>
-                <div class="g-meta"><span>Fun Offroad</span><a class="g-link" href="paket/offroad-coban-putri.html">Paket Offroad Coban Putri <i class="bi bi-arrow-right"></i></a></div>
+                <div class="g-meta"><span>Fun Offroad</span><a class="g-link" href="paket/offroad-coban-putri.html">Paket Offroad Coban Putri <i class="bi bi-arrow-right" aria-hidden="true"></i></a></div>
               </div>
             </article>
             <article class="g-card" data-cat="perusahaan-komunitas fun-offroad team-building" style="--ar: 3/2">
@@ -465,10 +542,10 @@
                 <span class="media"><img src="assets/img/galeri/Offroad-Coban-Putri-08.webp" alt="Dua kendaraan 4x4 membawa rombongan di hutan pinus Coban Putri" loading="lazy" decoding="async" width="744" height="496" /><span class="chip chip-dark">Perusahaan &amp; Komunitas</span></span>
               </button>
               <div class="g-info">
-                <small><i class="bi bi-tag-fill"></i>Perusahaan &amp; Komunitas Coban Putri</small>
+                <small><i class="bi bi-tag-fill" aria-hidden="true"></i>Perusahaan &amp; Komunitas Coban Putri</small>
                 <h3>Dua kendaraan 4x4 membawa rombongan di hutan pinus Coban Putri.</h3>
                 <p>Format rombongan cocok untuk gathering perusahaan dan komunitas.</p>
-                <div class="g-meta"><span>Perusahaan &amp; Komunitas</span><a class="g-link" href="paket/offroad-perusahaan-komunitas-batu.html">Offroad Perusahaan &amp; Komunitas <i class="bi bi-arrow-right"></i></a></div>
+                <div class="g-meta"><span>Perusahaan &amp; Komunitas</span><a class="g-link" href="paket/offroad-perusahaan-komunitas-batu.html">Offroad Perusahaan &amp; Komunitas <i class="bi bi-arrow-right" aria-hidden="true"></i></a></div>
               </div>
             </article>
             <article class="g-card" data-cat="keluarga fun-offroad" style="--ar: 3/2">
@@ -476,10 +553,10 @@
                 <span class="media"><img src="assets/img/galeri/Offroad-Coban-Putri-10.webp" alt="Rombongan berfoto di kendaraan 4x4 di jalur hutan pinus" loading="lazy" decoding="async" width="1200" height="800" /><span class="chip chip-dark">Keluarga</span></span>
               </button>
               <div class="g-info">
-                <small><i class="bi bi-tag-fill"></i>Keluarga Coban Putri</small>
+                <small><i class="bi bi-tag-fill" aria-hidden="true"></i>Keluarga Coban Putri</small>
                 <h3>Rombongan berfoto di kendaraan 4x4 di jalur hutan pinus.</h3>
                 <p>Momen foto bersama di tengah rute Fun Offroad Coban Putri.</p>
-                <div class="g-meta"><span>Keluarga</span><a class="g-link" href="paket/offroad-keluarga-coban-putri.html">Paket Offroad Keluarga <i class="bi bi-arrow-right"></i></a></div>
+                <div class="g-meta"><span>Keluarga</span><a class="g-link" href="paket/offroad-keluarga-coban-putri.html">Paket Offroad Keluarga <i class="bi bi-arrow-right" aria-hidden="true"></i></a></div>
               </div>
             </article>
             <article class="g-card" data-cat="keluarga fun-offroad" style="--ar: 3/2">
@@ -487,10 +564,10 @@
                 <span class="media"><img src="assets/img/galeri/Offroad-Coban-Putri-09.webp" alt="Rombongan keluarga berfoto di Land Rover kuning Coban Putri" loading="lazy" decoding="async" width="1200" height="800" /><span class="chip chip-dark">Keluarga</span></span>
               </button>
               <div class="g-info">
-                <small><i class="bi bi-tag-fill"></i>Keluarga Coban Putri</small>
+                <small><i class="bi bi-tag-fill" aria-hidden="true"></i>Keluarga Coban Putri</small>
                 <h3>Rombongan keluarga berfoto di Land Rover kuning Coban Putri.</h3>
                 <p>Paket keluarga dan rombongan kecil mulai 5 orang.</p>
-                <div class="g-meta"><span>Keluarga</span><a class="g-link" href="paket/offroad-keluarga-coban-putri.html">Paket Offroad Keluarga <i class="bi bi-arrow-right"></i></a></div>
+                <div class="g-meta"><span>Keluarga</span><a class="g-link" href="paket/offroad-keluarga-coban-putri.html">Paket Offroad Keluarga <i class="bi bi-arrow-right" aria-hidden="true"></i></a></div>
               </div>
             </article>
             <article class="g-card" data-cat="fun-offroad keluarga perusahaan-komunitas" style="--ar: 3/2">
@@ -498,10 +575,10 @@
                 <span class="media"><img src="assets/img/galeri/Offroad-Coban-Putri-05.webp" alt="Kendaraan 4x4 melintasi sungai dangkal di kawasan Coban Putri" loading="lazy" decoding="async" width="1008" height="672" /><span class="chip chip-dark">Fun Offroad</span></span>
               </button>
               <div class="g-info">
-                <small><i class="bi bi-tag-fill"></i>Fun Offroad Coban Putri</small>
+                <small><i class="bi bi-tag-fill" aria-hidden="true"></i>Fun Offroad Coban Putri</small>
                 <h3>Kendaraan 4x4 melintasi sungai dangkal di kawasan Coban Putri.</h3>
                 <p>Rute sungai menjadi bagian pengalaman Fun Offroad Coban Putri.</p>
-                <div class="g-meta"><span>Fun Offroad</span><a class="g-link" href="paket/offroad-coban-putri.html">Paket Offroad Coban Putri <i class="bi bi-arrow-right"></i></a></div>
+                <div class="g-meta"><span>Fun Offroad</span><a class="g-link" href="paket/offroad-coban-putri.html">Paket Offroad Coban Putri <i class="bi bi-arrow-right" aria-hidden="true"></i></a></div>
               </div>
             </article>
             <article class="g-card" data-cat="keluarga fun-offroad" style="--ar: 3/2">
@@ -509,10 +586,10 @@
                 <span class="media"><img src="assets/img/galeri/Offroad-Coban-Putri-06.webp" alt="Land Rover kuning membawa peserta menyusuri jalan tanah hutan pinus" loading="lazy" decoding="async" width="972" height="648" /><span class="chip chip-dark">Keluarga</span></span>
               </button>
               <div class="g-info">
-                <small><i class="bi bi-tag-fill"></i>Keluarga Coban Putri</small>
+                <small><i class="bi bi-tag-fill" aria-hidden="true"></i>Keluarga Coban Putri</small>
                 <h3>Land Rover kuning membawa peserta menyusuri jalan tanah hutan pinus.</h3>
                 <p>Jalur hutan pinus yang teduh untuk rombongan kecil dan keluarga.</p>
-                <div class="g-meta"><span>Keluarga</span><a class="g-link" href="paket/offroad-keluarga-coban-putri.html">Paket Offroad Keluarga <i class="bi bi-arrow-right"></i></a></div>
+                <div class="g-meta"><span>Keluarga</span><a class="g-link" href="paket/offroad-keluarga-coban-putri.html">Paket Offroad Keluarga <i class="bi bi-arrow-right" aria-hidden="true"></i></a></div>
               </div>
             </article>
             <article class="g-card" data-cat="perusahaan-komunitas fun-offroad" style="--ar: 3/2">
@@ -520,10 +597,10 @@
                 <span class="media"><img src="assets/img/galeri/Offroad-Coban-Putri-15.webp" alt="Peserta rombongan melambaikan tangan dari Land Rover di jalur sungai" loading="lazy" decoding="async" width="1056" height="704" /><span class="chip chip-dark">Perusahaan &amp; Komunitas</span></span>
               </button>
               <div class="g-info">
-                <small><i class="bi bi-tag-fill"></i>Perusahaan &amp; Komunitas Coban Putri</small>
+                <small><i class="bi bi-tag-fill" aria-hidden="true"></i>Perusahaan &amp; Komunitas Coban Putri</small>
                 <h3>Peserta rombongan melambaikan tangan dari Land Rover di jalur sungai.</h3>
                 <p>Kebersamaan rombongan selama menyusuri rute Coban Putri.</p>
-                <div class="g-meta"><span>Perusahaan &amp; Komunitas</span><a class="g-link" href="paket/offroad-perusahaan-komunitas-batu.html">Offroad Perusahaan &amp; Komunitas <i class="bi bi-arrow-right"></i></a></div>
+                <div class="g-meta"><span>Perusahaan &amp; Komunitas</span><a class="g-link" href="paket/offroad-perusahaan-komunitas-batu.html">Offroad Perusahaan &amp; Komunitas <i class="bi bi-arrow-right" aria-hidden="true"></i></a></div>
               </div>
             </article>
             <article class="g-card" data-cat="fun-offroad keluarga" style="--ar: 3/2">
@@ -531,15 +608,15 @@
                 <span class="media"><img src="assets/img/galeri/Offroad-Coban-Putri-07.webp" alt="Land Rover putih membawa peserta di jalur tanah hutan pinus" loading="lazy" decoding="async" width="720" height="480" /><span class="chip chip-dark">Fun Offroad</span></span>
               </button>
               <div class="g-info">
-                <small><i class="bi bi-tag-fill"></i>Fun Offroad Coban Putri</small>
+                <small><i class="bi bi-tag-fill" aria-hidden="true"></i>Fun Offroad Coban Putri</small>
                 <h3>Land Rover putih membawa peserta di jalur tanah hutan pinus.</h3>
                 <p>Armada 4x4 besar untuk peserta perusahaan, komunitas, dan keluarga.</p>
-                <div class="g-meta"><span>Fun Offroad</span><a class="g-link" href="paket/offroad-coban-putri.html">Paket Offroad Coban Putri <i class="bi bi-arrow-right"></i></a></div>
+                <div class="g-meta"><span>Fun Offroad</span><a class="g-link" href="paket/offroad-coban-putri.html">Paket Offroad Coban Putri <i class="bi bi-arrow-right" aria-hidden="true"></i></a></div>
               </div>
             </article>
           </div>
           <div id="galEmpty" class="empty-state" role="status">
-            <i class="bi bi-images display-6 text-amber"></i>
+            <i class="bi bi-images display-6 text-amber" aria-hidden="true"></i>
             <h3 class="h-lg mt-3">Jelajahi dokumentasi kategori lainnya</h3>
             <p class="mb-4">Lihat dokumentasi kegiatan pada kategori lain, atau hubungi tim reservasi untuk rekomendasi paket sesuai rombongan Anda.</p>
             <a
@@ -547,7 +624,7 @@
               href="https://wa.me/6281233989707?text=Halo%20offroadcobanputri.com%2C%20boleh%20minta%20contoh%20foto/video%20dokumentasi%20acara%20sebelumnya%3F"
               target="_blank"
               rel="noopener"
-              ><i class="bi bi-whatsapp"></i>Minta Dokumentasi via WhatsApp</a
+              ><i class="bi bi-whatsapp" aria-hidden="true"></i>Minta Dokumentasi via WhatsApp</a
             >
           </div>
         </div>
@@ -632,27 +709,27 @@
 <div class="footer-col footer-brand"><a class="brand mb-3" href="index.html"><img src="assets/img/Logo-Offroad-Coban-Putri---small.webp" width="38" height="38" alt="Logo Offroad Coban Putri"><span class="brand-text"><b>Offroad <em>Coban Putri</em></b><small>4x4 Adventure Tour Batu</small></span></a>
 <p class="small mt-3">Operator Fun Offroad Land Rover dan Jeep 4x4 di Kawasan Wisata Coban Putri, Kota Batu, untuk perusahaan, komunitas, dan keluarga.</p>
 <div class="social">
-<a href="https://instagram.com/offroad_cobanputri" target="_blank" rel="noopener" aria-label="Instagram Offroad Coban Putri"><i class="bi bi-instagram"></i></a>
-<a href="https://www.facebook.com/offroadcobanputri" target="_blank" rel="noopener" aria-label="Facebook Offroad Coban Putri"><i class="bi bi-facebook"></i></a>
-<a href="https://www.threads.net/@offroad_cobanputri" target="_blank" rel="noopener" aria-label="Threads Offroad Coban Putri"><i class="bi bi-threads"></i></a>
-<a href="https://www.youtube.com/@OffroadCobanPutri" target="_blank" rel="noopener" aria-label="YouTube Offroad Coban Putri"><i class="bi bi-youtube"></i></a>
-<a href="https://www.tiktok.com/@offroadcobanputri" target="_blank" rel="noopener" aria-label="TikTok Offroad Coban Putri"><i class="bi bi-tiktok"></i></a>
-<a href="https://www.linkedin.com/company/offroadcobanputri/" target="_blank" rel="noopener" aria-label="LinkedIn Offroad Coban Putri"><i class="bi bi-linkedin"></i></a>
+<a href="https://instagram.com/offroad_cobanputri" target="_blank" rel="noopener" aria-label="Instagram Offroad Coban Putri"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+<a href="https://www.facebook.com/offroadcobanputri" target="_blank" rel="noopener" aria-label="Facebook Offroad Coban Putri"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+<a href="https://www.threads.net/@offroad_cobanputri" target="_blank" rel="noopener" aria-label="Threads Offroad Coban Putri"><i class="bi bi-threads" aria-hidden="true"></i></a>
+<a href="https://www.youtube.com/@OffroadCobanPutri" target="_blank" rel="noopener" aria-label="YouTube Offroad Coban Putri"><i class="bi bi-youtube" aria-hidden="true"></i></a>
+<a href="https://www.tiktok.com/@offroadcobanputri" target="_blank" rel="noopener" aria-label="TikTok Offroad Coban Putri"><i class="bi bi-tiktok" aria-hidden="true"></i></a>
+<a href="https://www.linkedin.com/company/offroadcobanputri/" target="_blank" rel="noopener" aria-label="LinkedIn Offroad Coban Putri"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
 </div></div>
 <div class="footer-col footer-nav"><h2 class="footer-title">Navigasi Cepat</h2><ul class="footer-links">
 <li><a href="index.html">Home</a></li><li><a href="tentang-kami.html">Tentang Kami</a></li><li><a href="paket.html">Paket</a></li><li><a href="paket/outbound-batu-malang.html">Outbound Batu Malang</a></li><li><a href="paket/outbound-mojokerto-trawas-pacet.html">Outbound Mojokerto Trawas Pacet</a></li><li><a href="paket/gathering-batu-malang.html">Gathering Batu Malang</a></li><li><a href="paket/rafting-batu-malang.html">Rafting Batu Malang</a></li><li><a href="paket/paintball-batu-malang.html">Paintball Batu Malang</a></li><li><a href="paket/bromo-adventure.html">Bromo Adventure</a></li><li><a href="galeri.html">Galeri</a></li><li><a href="artikel.html">Artikel</a></li><li><a href="kontak-reservasi.html">Kontak</a></li></ul></div>
 <div class="footer-col footer-info"><h2 class="footer-title">Informasi Kontak</h2><ul class="footer-contact">
-<li><i class="bi bi-geo-alt-fill"></i><span>Kawasan Wisata Coban Putri Jalur Lingkar Barat, Oro-Oro Ombo, Kec. Batu, Kota Batu, Jawa Timur 65316</span></li>
-<li><i class="bi bi-telephone-fill"></i><a href="tel:+6281233989707">0812-3398-9707</a></li>
-<li><i class="bi bi-clock"></i><span>Layanan reservasi setiap hari 08.00–17.00 WIB</span></li></ul></div>
+<li><i class="bi bi-geo-alt-fill" aria-hidden="true"></i><span>Kawasan Wisata Coban Putri Jalur Lingkar Barat, Oro-Oro Ombo, Kec. Batu, Kota Batu, Jawa Timur 65316</span></li>
+<li><i class="bi bi-telephone-fill" aria-hidden="true"></i><a href="tel:+6281233989707">0812-3398-9707</a></li>
+<li><i class="bi bi-clock" aria-hidden="true"></i><span>Layanan reservasi setiap hari 08.00–17.00 WIB</span></li></ul></div>
 <div class="footer-col footer-cta"><h2 class="footer-title">Cek Tanggal &amp; Paket</h2>
-<a class="footer-cta-img" href="https://wa.me/6281233989707?text=Halo%20Offroad%20Coban%20Putri%2C%20saya%20ingin%20cek%20tanggal%20dan%20paket%20offroad." target="_blank" rel="noopener" aria-label="Chat WhatsApp reservasi Offroad Coban Putri"><img src="assets/img/paket/Offroad-Coban-Putri-02.webp" alt="Land Rover kuning Fun Offroad Coban Putri di jalur hutan pinus" loading="lazy" width="1200" height="800"><span><i class="bi bi-whatsapp"></i> Cek Tanggal via WhatsApp</span></a>
+<a class="footer-cta-img" href="https://wa.me/6281233989707?text=Halo%20Offroad%20Coban%20Putri%2C%20saya%20ingin%20cek%20tanggal%20dan%20paket%20offroad." target="_blank" rel="noopener" aria-label="Chat WhatsApp reservasi Offroad Coban Putri"><img src="assets/img/paket/Offroad-Coban-Putri-02.webp" alt="Land Rover kuning Fun Offroad Coban Putri di jalur hutan pinus" loading="lazy" width="1200" height="800"><span><i class="bi bi-whatsapp" aria-hidden="true"></i> Cek Tanggal via WhatsApp</span></a>
 <p class="small mt-2"><a href="paket/offroad-coban-putri.html">Lihat Paket Offroad Coban Putri mulai Rp200.000/orang</a></p></div>
 </div>
 <div class="footer-base d-flex flex-wrap justify-content-between gap-2"><p>Copyright © 2026 offroadcobanputri.com. Seluruh hak cipta dilindungi undang-undang.</p><p>Petualangan dengan keselamatan, kekompakan, dan hormat pada alam.</p></div>
 </div></footer>
     <button type="button" class="back-to-top" id="backToTop" aria-label="Kembali ke atas">
-      <i class="bi bi-chevron-up"></i>
+      <i class="bi bi-chevron-up" aria-hidden="true"></i>
     </button>
     <a
       class="wa-float"
@@ -660,7 +737,7 @@
       target="_blank"
       rel="noopener"
       aria-label="Chat WhatsApp offroadcobanputri.com"
-      ><i class="bi bi-whatsapp"></i
+      ><i class="bi bi-whatsapp" aria-hidden="true"></i
     ></a>
     <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
     <script src="assets/js/main.js"></script>

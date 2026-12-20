@@ -58,51 +58,120 @@
     <link rel="stylesheet" href="assets/css/main.css" />
     <!-- Structured data -->
     <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "WebPage",
-        "name": "Kontak dan Reservasi Offroad Coban Putri",
-        "description": "Reservasi Offroad Coban Putri via WhatsApp 0812-3398-9707, layanan reservasi 08.00–17.00. DP 30% tujuh hari sebelum pelaksanaan.",
-        "url": "https://offroadcobanputri.com/kontak-reservasi",
-        "isPartOf": {
-          "@type": "WebSite",
-          "name": "Offroad Coban Putri",
-          "url": "https://offroadcobanputri.com/"
-        },
-        "about": {
-          "@type": "LocalBusiness",
-          "name": "Offroad Coban Putri",
-          "logo": "https://offroadcobanputri.com/assets/img/Logo-Offroad-Coban-Putri---Landscape-1200.webp",
-          "image": "https://offroadcobanputri.com/assets/img/Logo-Offroad-Coban-Putri---Landscape-1200.webp",
-          "sameAs": ["https://www.instagram.com/offroad_cobanputri/","https://www.threads.net/@offroad_cobanputri","https://www.youtube.com/@OffroadCobanPutri","https://www.tiktok.com/@offroadcobanputri","https://www.linkedin.com/company/offroadcobanputri/","https://www.facebook.com/offroadcobanputri"],
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "WebPage",
+    "ContactPage"
+  ],
+  "name": "Kontak dan Reservasi Offroad Coban Putri",
+  "description": "Reservasi Offroad Coban Putri via WhatsApp 0812-3398-9707, layanan reservasi 08.00–17.00. DP 30% tujuh hari sebelum pelaksanaan.",
+  "url": "https://offroadcobanputri.com/kontak-reservasi",
+  "isPartOf": {
+    "@type": "WebSite",
+    "@id": "https://offroadcobanputri.com/#website",
+    "name": "Offroad Coban Putri",
+    "url": "https://offroadcobanputri.com/",
+    "inLanguage": "id-ID",
+    "publisher": {
+      "@id": "https://offroadcobanputri.com/#localbusiness"
+    }
+  },
+  "about": {
+    "@type": "LocalBusiness",
+    "@id": "https://offroadcobanputri.com/#localbusiness",
+    "name": "Offroad Coban Putri",
+    "description": "Operator Fun Offroad Land Rover dan Jeep 4x4 di Kawasan Wisata Coban Putri, Kota Batu, untuk perusahaan, komunitas, dan keluarga.",
+    "url": "https://offroadcobanputri.com/",
+    "logo": "https://offroadcobanputri.com/assets/img/Logo-Offroad-Coban-Putri---Landscape-1200.webp",
+    "image": "https://offroadcobanputri.com/assets/img/Offroad-Coban-Putri---01.webp",
+    "telephone": "+62-812-3398-9707",
+    "priceRange": "Rp85.000–Rp425.000",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Kawasan Wisata Coban Putri Jalur Lingkar Barat, Oro-Oro Ombo, Kec. Batu",
+      "addressLocality": "Kota Batu",
+      "addressRegion": "Jawa Timur",
+      "postalCode": "65316",
+      "addressCountry": "ID"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": -7.91,
+      "longitude": 112.5287
+    },
+    "hasMap": "https://www.google.com/maps?q=-7.9100,112.5287",
+    "areaServed": [
+      "Kota Batu",
+      "Malang",
+      "Mojokerto (Trawas dan Pacet)",
+      "Bromo"
+    ],
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "08:00",
+      "closes": "17:00"
+    },
+    "contactPoint": {
+      "@type": "ContactPoint",
       "telephone": "+62-812-3398-9707",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "Kawasan Wisata Coban Putri Jalur Lingkar Barat, Oro-Oro Ombo, Kec. Batu",
-            "addressLocality": "Kota Batu",
-            "addressRegion": "Jawa Timur",
-            "postalCode": "65316",
-            "addressCountry": "ID"
-          },
-          "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": -7.9100,
-            "longitude": 112.5287
-          },
-          "hasMap": "https://www.google.com/maps?q=-7.9100,112.5287",
-          "areaServed": ["Kota Batu", "Malang", "Mojokerto (Trawas dan Pacet)", "Bromo"],
-          "openingHours": "Mo-Su 08:00-17:00",
-          "contactPoint": {
-            "@type": "ContactPoint",
-            "telephone": "+62-812-3398-9707",
-            "contactType": "reservations",
-            "areaServed": "ID",
-            "availableLanguage": "id"
-          }
-        }
-      }
-    </script>
-  </head>
+      "contactType": "reservations",
+      "areaServed": "ID",
+      "availableLanguage": [
+        "id"
+      ]
+    },
+    "sameAs": [
+      "https://www.instagram.com/offroad_cobanputri/",
+      "https://www.threads.net/@offroad_cobanputri",
+      "https://www.linkedin.com/company/offroadcobanputri/",
+      "https://www.youtube.com/@OffroadCobanPutri",
+      "https://www.tiktok.com/@offroadcobanputri",
+      "https://www.facebook.com/offroadcobanputri"
+    ]
+  },
+  "@id": "https://offroadcobanputri.com/kontak-reservasi#webpage",
+  "inLanguage": "id-ID",
+  "publisher": {
+    "@id": "https://offroadcobanputri.com/#localbusiness"
+  },
+  "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://offroadcobanputri.com/assets/img/paket/Offroad-Coban-Putri-02.webp"
+  }
+}
+</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "@id": "https://offroadcobanputri.com/kontak-reservasi#breadcrumb",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Beranda",
+      "item": "https://offroadcobanputri.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Kontak & Reservasi",
+      "item": "https://offroadcobanputri.com/kontak-reservasi"
+    }
+  ]
+}
+</script>
+</head>
 
   <body>
     <a class="skip-link" href="#main">Lewati ke konten utama</a>
@@ -125,7 +194,7 @@
             aria-expanded="false"
             aria-label="Buka menu"
           >
-            <i class="bi bi-list"></i>
+            <i class="bi bi-list" aria-hidden="true"></i>
           </button>
           <div class="collapse navbar-collapse" id="mainNav">
             <ul class="navbar-nav nav-ox mx-lg-auto">
@@ -139,7 +208,7 @@
               </li>
             </ul>
             <a class="btn-ox btn-amber btn-sm-ox" href="kontak-reservasi.html#booking-form"
-              ><i class="bi bi-calendar-check"></i>Booking</a
+              ><i class="bi bi-calendar-check" aria-hidden="true"></i>Booking</a
             >
           </div>
         </div>
@@ -150,7 +219,7 @@
         <nav aria-label="Breadcrumb">
           <ol class="crumbs">
             <li>
-              <a href="index.html"><i class="bi bi-house-door"></i>Beranda</a>
+              <a href="index.html"><i class="bi bi-house-door" aria-hidden="true"></i>Beranda</a>
             </li>
             <li aria-current="page">Kontak</li>
           </ol>
@@ -182,7 +251,7 @@
             <div class="col-lg-7">
               <div class="form-panel">
                 <span class="chip chip-amber mb-3"
-                  ><i class="bi bi-clipboard-check"></i>Formulir Reservasi WhatsApp</span
+                  ><i class="bi bi-clipboard-check" aria-hidden="true"></i>Formulir Reservasi WhatsApp</span
                 >
                 <h2 id="form-title" class="h-xl mb-3">Cek Tanggal dan Paket</h2>
                 <p class="mb-4">Isi detail singkat di bawah ini. Tombol kirim akan membuka WhatsApp reservasi dengan format pesan yang rapi.</p>
@@ -366,15 +435,15 @@
                     </div>
                     <div class="col-12 d-flex flex-wrap align-items-center gap-3">
                       <button class="btn-ox btn-amber" type="submit">
-                        <i class="bi bi-whatsapp"></i>Kirim Detail ke WhatsApp
+                        <i class="bi bi-whatsapp" aria-hidden="true"></i>Kirim Detail ke WhatsApp
                       </button>
                       <span class="small text-sage"
-                        ><i class="bi bi-shield-check text-amber"></i> Pesan langsung diarahkan ke WhatsApp resmi tim reservasi.</span
+                        ><i class="bi bi-shield-check text-amber" aria-hidden="true"></i> Pesan langsung diarahkan ke WhatsApp resmi tim reservasi.</span
                       >
                     </div>
                   </div>
                   <div id="formSuccess" class="form-success" role="status">
-                    <i class="bi bi-check2-circle"></i>
+                    <i class="bi bi-check2-circle" aria-hidden="true"></i>
                     <div>
                       <strong class="text-white"
                         >WhatsApp terbuka dengan detail pesanan Anda</strong
@@ -399,7 +468,7 @@
               <article class="basecamp">
                 <a class="contact-photo" href="https://wa.me/6281233989707?text=Halo%20Offroad%20Coban%20Putri%2C%20saya%20ingin%20cek%20tanggal%20dan%20paket%20offroad." target="_blank" rel="noopener" aria-label="Chat WhatsApp reservasi Offroad Coban Putri">
                   <img src="assets/img/paket/Offroad-Coban-Putri-02.webp" alt="Land Rover kuning Fun Offroad Coban Putri di jalur hutan pinus" loading="lazy" width="1200" height="800" />
-                  <span><i class="bi bi-whatsapp"></i> Hubungi Tim Reservasi via WhatsApp</span>
+                  <span><i class="bi bi-whatsapp" aria-hidden="true"></i> Hubungi Tim Reservasi via WhatsApp</span>
                 </a>
                 <header>
                   <div>
@@ -408,7 +477,7 @@
                   </div>
                 </header>
                 <div class="addr">
-                  <i class="bi bi-geo-alt-fill"></i>
+                  <i class="bi bi-geo-alt-fill" aria-hidden="true"></i>
                   <span>Kawasan Wisata Coban Putri Jalur Lingkar Barat, Oro-Oro Ombo, Kec. Batu, Kota Batu, Jawa Timur 65316</span>
                 </div>
                 <div class="hot">
@@ -478,7 +547,7 @@
             <div class="col-md-6 col-xl-3">
               <div class="step-card">
                 <div>
-                  <div class="step-num"><b>01</b><i class="bi bi-whatsapp"></i></div>
+                  <div class="step-num"><b>01</b><i class="bi bi-whatsapp" aria-hidden="true"></i></div>
                   <h3>Hubungi Tim Reservasi</h3>
                   <p>Sampaikan tanggal, jumlah peserta, dan paket yang dipilih melalui WhatsApp.</p>
                 </div>
@@ -488,7 +557,7 @@
             <div class="col-md-6 col-xl-3">
               <div class="step-card">
                 <div>
-                  <div class="step-num"><b>02</b><i class="bi bi-calendar-check"></i></div>
+                  <div class="step-num"><b>02</b><i class="bi bi-calendar-check" aria-hidden="true"></i></div>
                   <h3>Cek Ketersediaan</h3>
                   <p>Tim reservasi mengecek jadwal armada dan mengonfirmasi harga sesuai minimum peserta.</p>
                 </div>
@@ -498,7 +567,7 @@
             <div class="col-md-6 col-xl-3">
               <div class="step-card">
                 <div>
-                  <div class="step-num"><b>03</b><i class="bi bi-wallet2"></i></div>
+                  <div class="step-num"><b>03</b><i class="bi bi-wallet2" aria-hidden="true"></i></div>
                   <h3>Bayar DP 30%</h3>
                   <p>DP 30% dibayar 7 hari sebelum pelaksanaan untuk mengunci reservasi.</p>
                 </div>
@@ -508,7 +577,7 @@
             <div class="col-md-6 col-xl-3">
               <div class="step-card">
                 <div>
-                  <div class="step-num"><b>04</b><i class="bi bi-flag"></i></div>
+                  <div class="step-num"><b>04</b><i class="bi bi-flag" aria-hidden="true"></i></div>
                   <h3>Pelaksanaan Trip</h3>
                   <p>Datang ke titik kumpul sesuai arahan tim reservasi dan ikuti briefing sebelum berangkat.</p>
                 </div>
@@ -524,27 +593,27 @@
 <div class="footer-col footer-brand"><a class="brand mb-3" href="index.html"><img src="assets/img/Logo-Offroad-Coban-Putri---small.webp" width="38" height="38" alt="Logo Offroad Coban Putri"><span class="brand-text"><b>Offroad <em>Coban Putri</em></b><small>4x4 Adventure Tour Batu</small></span></a>
 <p class="small mt-3">Operator Fun Offroad Land Rover dan Jeep 4x4 di Kawasan Wisata Coban Putri, Kota Batu, untuk perusahaan, komunitas, dan keluarga.</p>
 <div class="social">
-<a href="https://instagram.com/offroad_cobanputri" target="_blank" rel="noopener" aria-label="Instagram Offroad Coban Putri"><i class="bi bi-instagram"></i></a>
-<a href="https://www.facebook.com/offroadcobanputri" target="_blank" rel="noopener" aria-label="Facebook Offroad Coban Putri"><i class="bi bi-facebook"></i></a>
-<a href="https://www.threads.net/@offroad_cobanputri" target="_blank" rel="noopener" aria-label="Threads Offroad Coban Putri"><i class="bi bi-threads"></i></a>
-<a href="https://www.youtube.com/@OffroadCobanPutri" target="_blank" rel="noopener" aria-label="YouTube Offroad Coban Putri"><i class="bi bi-youtube"></i></a>
-<a href="https://www.tiktok.com/@offroadcobanputri" target="_blank" rel="noopener" aria-label="TikTok Offroad Coban Putri"><i class="bi bi-tiktok"></i></a>
-<a href="https://www.linkedin.com/company/offroadcobanputri/" target="_blank" rel="noopener" aria-label="LinkedIn Offroad Coban Putri"><i class="bi bi-linkedin"></i></a>
+<a href="https://instagram.com/offroad_cobanputri" target="_blank" rel="noopener" aria-label="Instagram Offroad Coban Putri"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+<a href="https://www.facebook.com/offroadcobanputri" target="_blank" rel="noopener" aria-label="Facebook Offroad Coban Putri"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+<a href="https://www.threads.net/@offroad_cobanputri" target="_blank" rel="noopener" aria-label="Threads Offroad Coban Putri"><i class="bi bi-threads" aria-hidden="true"></i></a>
+<a href="https://www.youtube.com/@OffroadCobanPutri" target="_blank" rel="noopener" aria-label="YouTube Offroad Coban Putri"><i class="bi bi-youtube" aria-hidden="true"></i></a>
+<a href="https://www.tiktok.com/@offroadcobanputri" target="_blank" rel="noopener" aria-label="TikTok Offroad Coban Putri"><i class="bi bi-tiktok" aria-hidden="true"></i></a>
+<a href="https://www.linkedin.com/company/offroadcobanputri/" target="_blank" rel="noopener" aria-label="LinkedIn Offroad Coban Putri"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
 </div></div>
 <div class="footer-col footer-nav"><h2 class="footer-title">Navigasi Cepat</h2><ul class="footer-links">
 <li><a href="index.html">Home</a></li><li><a href="tentang-kami.html">Tentang Kami</a></li><li><a href="paket.html">Paket</a></li><li><a href="paket/outbound-batu-malang.html">Outbound Batu Malang</a></li><li><a href="paket/outbound-mojokerto-trawas-pacet.html">Outbound Mojokerto Trawas Pacet</a></li><li><a href="paket/gathering-batu-malang.html">Gathering Batu Malang</a></li><li><a href="paket/rafting-batu-malang.html">Rafting Batu Malang</a></li><li><a href="paket/paintball-batu-malang.html">Paintball Batu Malang</a></li><li><a href="paket/bromo-adventure.html">Bromo Adventure</a></li><li><a href="galeri.html">Galeri</a></li><li><a href="artikel.html">Artikel</a></li><li><a href="kontak-reservasi.html">Kontak</a></li></ul></div>
 <div class="footer-col footer-info"><h2 class="footer-title">Informasi Kontak</h2><ul class="footer-contact">
-<li><i class="bi bi-geo-alt-fill"></i><span>Kawasan Wisata Coban Putri Jalur Lingkar Barat, Oro-Oro Ombo, Kec. Batu, Kota Batu, Jawa Timur 65316</span></li>
-<li><i class="bi bi-telephone-fill"></i><a href="tel:+6281233989707">0812-3398-9707</a></li>
-<li><i class="bi bi-clock"></i><span>Layanan reservasi setiap hari 08.00–17.00 WIB</span></li></ul></div>
+<li><i class="bi bi-geo-alt-fill" aria-hidden="true"></i><span>Kawasan Wisata Coban Putri Jalur Lingkar Barat, Oro-Oro Ombo, Kec. Batu, Kota Batu, Jawa Timur 65316</span></li>
+<li><i class="bi bi-telephone-fill" aria-hidden="true"></i><a href="tel:+6281233989707">0812-3398-9707</a></li>
+<li><i class="bi bi-clock" aria-hidden="true"></i><span>Layanan reservasi setiap hari 08.00–17.00 WIB</span></li></ul></div>
 <div class="footer-col footer-cta"><h2 class="footer-title">Cek Tanggal &amp; Paket</h2>
-<a class="footer-cta-img" href="https://wa.me/6281233989707?text=Halo%20Offroad%20Coban%20Putri%2C%20saya%20ingin%20cek%20tanggal%20dan%20paket%20offroad." target="_blank" rel="noopener" aria-label="Chat WhatsApp reservasi Offroad Coban Putri"><img src="assets/img/paket/Offroad-Coban-Putri-02.webp" alt="Land Rover kuning Fun Offroad Coban Putri di jalur hutan pinus" loading="lazy" width="1200" height="800"><span><i class="bi bi-whatsapp"></i> Cek Tanggal via WhatsApp</span></a>
+<a class="footer-cta-img" href="https://wa.me/6281233989707?text=Halo%20Offroad%20Coban%20Putri%2C%20saya%20ingin%20cek%20tanggal%20dan%20paket%20offroad." target="_blank" rel="noopener" aria-label="Chat WhatsApp reservasi Offroad Coban Putri"><img src="assets/img/paket/Offroad-Coban-Putri-02.webp" alt="Land Rover kuning Fun Offroad Coban Putri di jalur hutan pinus" loading="lazy" width="1200" height="800"><span><i class="bi bi-whatsapp" aria-hidden="true"></i> Cek Tanggal via WhatsApp</span></a>
 <p class="small mt-2"><a href="paket/offroad-coban-putri.html">Lihat Paket Offroad Coban Putri mulai Rp200.000/orang</a></p></div>
 </div>
 <div class="footer-base d-flex flex-wrap justify-content-between gap-2"><p>Copyright © 2026 offroadcobanputri.com. Seluruh hak cipta dilindungi undang-undang.</p><p>Petualangan dengan keselamatan, kekompakan, dan hormat pada alam.</p></div>
 </div></footer>
     <button type="button" class="back-to-top" id="backToTop" aria-label="Kembali ke atas">
-      <i class="bi bi-chevron-up"></i>
+      <i class="bi bi-chevron-up" aria-hidden="true"></i>
     </button>
     <a
       class="wa-float"
@@ -552,7 +621,7 @@
       target="_blank"
       rel="noopener"
       aria-label="Chat WhatsApp offroadcobanputri.com"
-      ><i class="bi bi-whatsapp"></i
+      ><i class="bi bi-whatsapp" aria-hidden="true"></i
     ></a>
     <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
     <script src="assets/js/main.js"></script>
