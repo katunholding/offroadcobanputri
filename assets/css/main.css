@@ -4241,3 +4241,13 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
   .site-header .navbar-nav .dropdown-menu{position:static;float:none;width:100%;margin:.35rem 0 .75rem;box-shadow:none}
   .site-header .dropdown-item{display:flex;align-items:center;min-height:44px;padding:.65rem .8rem;white-space:normal}
 }
+
+/* Badge di atas gambar dihapus (20 Des 2026): foto tampil
+   bersih di desktop/tablet/mobile, info badge tetap ada di
+   teks kartu (judul, deskripsi, meta, footer). Aturan ini
+   pengaman agar badge overlay tidak muncul lagi. */
+.pkg-media>.chip,.pkg-media .position-absolute,.g-card .chip,
+.post-card .chip,.post-card .read,.featured-post .chips,
+.fleet-card .chip,.team-card .chip,.ribbon,.float-badge,
+.flyer-logo-badge,.flyer-brand-pill,.collage figcaption{display:none!important}
+.collage figure::after{display:none!important}
