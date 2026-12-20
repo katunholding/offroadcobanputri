@@ -1,0 +1,14 @@
+/paket.html /paket 301
+/blog.html /artikel 301
+/blog/* /artikel/:splat 301
+/kontak.html /kontak-reservasi 301
+/tentang-kami.html /tentang-kami 301
+/galeri.html /galeri 301
+/paket/fun-offroad-track-mud-forest-trail.html /paket/offroad-coban-putri 301
+/paket/corporate-team-building-leadership-offroad.html /paket/offroad-perusahaan-komunitas-batu 301
+/paket/family-safari-overland-pine-glamping.html /paket/offroad-keluarga-coban-putri 301
+/paket/ultimate-combo-offroad-rafting-kasembon.html /paket/offroad-rafting 301
+/paket/atv-adventure-fun-mud-offroad-batu.html /paket 301
+/paket/bromo-sunrise-overland-lava-tour.html /paket 301
+/paket/wisata-bromo /paket/bromo-adventure 301
+/paket/wisata-bromo.html /paket/bromo-adventure 301
