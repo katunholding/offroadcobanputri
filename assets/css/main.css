@@ -4311,3 +4311,21 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
     pointer-events:auto;
   }
 }
+
+/* Article poster thumbnails: show full 1200x630 artwork without cropping */
+.post-card .media,.featured-post .media{aspect-ratio:1200/630;background:var(--ox-charcoal)}
+.post-card .media>img,.featured-post .media>img{width:100%;height:100%;object-fit:contain;object-position:center;background:var(--ox-charcoal)}
+.featured-post .media{min-height:0}
+.art-card img{aspect-ratio:1200/630;object-fit:contain;object-position:center;background:var(--ox-charcoal)}
+@media(max-width:767.98px){.featured-post .media{min-height:0;aspect-ratio:1200/630}}
+.featured-post .media{width:100%;height:auto;align-self:center}
+.featured-post .media>img{display:block;width:100%;height:auto;aspect-ratio:1200/630;object-fit:contain}
+.art-card>a:first-child{aspect-ratio:1200/630;background:var(--ox-charcoal)}
+.art-card img{height:100%}
+.art-related .art-card>a:first-child{aspect-ratio:1200/630;background:var(--ox-charcoal)}
+.art-related .art-card>a:first-child img{width:100%;height:100%;aspect-ratio:1200/630;object-fit:contain;object-position:center;background:var(--ox-charcoal)}
+
+/* Homepage package cards: owner artwork is 3:2, show it whole.
+   Scoped to homepage katalog only; /paket catalog unchanged. */
+.home-pkg .pkg-card .pkg-media{aspect-ratio:3/2;background:var(--ox-charcoal)}
+.home-pkg .pkg-card .pkg-media>img{width:100%;height:100%;object-fit:contain;object-position:center;background:var(--ox-charcoal)}
