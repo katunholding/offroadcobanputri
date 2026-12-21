@@ -40,5 +40,16 @@
         </div>
       </section>
     </main>
+    <script>
+      // Clean URL live; saat 404.html dibuka lokal, arahkan ke file .html.
+      if (window.location.protocol === "file:") {
+        Array.prototype.forEach.call(document.querySelectorAll('a[href^="/"]'), function (a) {
+          var href = a.getAttribute("href");
+          if (/^\/(paket(\/[a-z0-9-]+)?|artikel(\/[a-z0-9-]+)?|galeri|kontak-reservasi|tentang-kami)$/.test(href)) {
+            a.setAttribute("href", href.slice(1) + ".html");
+          }
+        });
+      }
+    </script>
   </body>
 </html>
