@@ -5,6 +5,25 @@
 (function () {
   "use strict";
 
+  /* ---- Clean URL live, file .html saat cek lokal -------------
+     HTML memakai clean URL absolut (/paket, /artikel/...) agar
+     crawler dan pengunjung live tidak melewati redirect .html.
+     Saat halaman dibuka langsung dari laptop (protokol file:),
+     tautan halaman ditulis ulang ke file .html relatif supaya
+     tetap bisa diklik tanpa server lokal. */
+  if (window.location.protocol === "file:") {
+    var parts = window.location.pathname.split("/");
+    var parentDir = parts.length > 1 ? parts[parts.length - 2] : "";
+    var prefix = parentDir === "paket" || parentDir === "artikel" ? "../" : "";
+    Array.prototype.forEach.call(document.querySelectorAll('a[href^="/"]'), function (a) {
+      var href = a.getAttribute("href");
+      var match = href.match(/^(\/|\/(?:paket|artikel)(?:\/[a-z0-9-]+)?|\/(?:galeri|kontak-reservasi|tentang-kami))([?#].*)?$/);
+      if (!match) return;
+      var path = match[1] === "/" ? "index.html" : match[1].slice(1) + ".html";
+      a.setAttribute("href", prefix + path + (match[2] || ""));
+    });
+  }
+
   /* ---- KONFIGURASI: ganti sebelum go-live ------------------- */
   var SITE = {
     wa: "6281233989707", // nomor WhatsApp CS (format internasional tanpa +)
