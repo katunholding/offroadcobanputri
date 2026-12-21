@@ -4329,3 +4329,11 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
    Scoped to homepage katalog only; /paket catalog unchanged. */
 .home-pkg .pkg-card .pkg-media{aspect-ratio:3/2;background:var(--ox-charcoal)}
 .home-pkg .pkg-card .pkg-media>img{width:100%;height:100%;object-fit:contain;object-position:center;background:var(--ox-charcoal)}
+
+/* Package artwork is 3:2: catalog cards + detail main image show whole, no crop.
+   Scoped to package media only; other layout unchanged. */
+.pkg-card .pkg-media,.pkg-lg .pkg-media{aspect-ratio:3/2;background:var(--ox-charcoal)}
+.pkg-card .pkg-media>img,.pkg-lg .pkg-media>img{width:100%;height:100%;object-fit:contain;object-position:center;background:var(--ox-charcoal)}
+.pkg-detail .flyer-header-banner{background:var(--ox-charcoal)}
+.pkg-detail .flyer-header-banner>img{width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;object-position:center;background:var(--ox-charcoal)}
+.pkg-detail .pkg-media img{aspect-ratio:3/2;object-fit:contain;object-position:center;background:var(--ox-charcoal)}
