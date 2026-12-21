@@ -1,0 +1,18 @@
+{
+  // Konfigurasi Cloudflare Workers + Static Assets.
+  // Tanpa file ini, Workers Builds menjalankan autoconfig dan gagal
+  // bila menemukan folder functions/ (Pages Functions) di root.
+  "name": "offroadcobanputri",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-21",
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS",
+    // Worker jalan duluan agar redirect www -> non-www selalu berlaku.
+    "run_worker_first": true,
+    // URL tidak dikenal: sajikan 404.html dengan status 404 (anti soft-404).
+    "not_found_handling": "404-page",
+    // Canonical bersih tanpa .html dan tanpa trailing slash.
+    "html_handling": "drop-trailing-slash"
+  }
+}
