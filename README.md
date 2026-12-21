@@ -7,7 +7,7 @@ Bootstrap HTML siap GitHub dan Cloudflare Pages. File lokal .html, URL publik be
 - JS di `assets/js/main.js` (global) dan `assets/js/booking.js` (kalkulator paket, konfigurasi via data attribute form).
 - Inline style hanya untuk CSS custom property (`--i`, `--ar`). Tidak ada inline event handler.
 - Asset memakai path relatif (`assets/...` di root, `../assets/...` di subfolder) agar benar di lokal dan Cloudflare Pages.
-- Cek lokal: ekstrak ZIP, buka `index.html`; semua link halaman memakai path relatif file `.html` sehingga bisa diklik via `file://` maupun Cloudflare Pages.
+- Cek lokal: ekstrak ZIP, buka `index.html`; link halaman memakai clean URL untuk publik; saat dibuka via `file://`, assets/js/main.js otomatis menulis ulang link ke file `.html` lokal.
 - Canonical, Open Graph, schema/breadcrumb JSON-LD, dan sitemap tetap memakai URL publik bersih tanpa `.html`.
 
 ## Catatan geo dan foto (20 Des 2026)

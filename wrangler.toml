@@ -1,0 +1,4 @@
+# Cloudflare Pages saja (bukan Workers).
+name = "offroadcobanputri"
+pages_build_output_dir = "."
+compatibility_date = "2025-06-01"
