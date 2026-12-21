@@ -47,6 +47,9 @@ Alamat: Kawasan Wisata Coban Putri Jalur Lingkar Barat, Oro-Oro Ombo, Kec. Batu,
 - [Persiapan Offroad Coban Putri: Checklist Pakaian dan Barang Bawaan](https://offroadcobanputri.com/artikel/persiapan-offroad-coban-putri): Checklist persiapan Fun Offroad Coban Putri: pakaian, sepatu, barang bawaan, kondisi peserta, anak minimum 10 tahun, dan hal yang perlu disampaikan ke tim.
 - [Rute Offroad Coban Putri: Hutan Pinus, Sungai, Double Track](https://offroadcobanputri.com/artikel/rute-offroad-coban-putri): Rute Fun Offroad Coban Putri melewati hutan pinus, sungai, dan double track selama 1–1,5 jam, finish di kawasan air terjun, rundown 08.00–11.30.
 
+- [Syarat & Ketentuan Reservasi](https://offroadcobanputri.com/syarat-ketentuan): DP, pelunasan, reschedule, pembatalan, usia anak, dan asuransi.
+- [Lokasi & Meeting Point](https://offroadcobanputri.com/lokasi-meeting-point): alamat dan meeting point berdasarkan kesepakatan.
+
 ## Optional
 
 - [Sitemap](https://offroadcobanputri.com/sitemap.xml): daftar URL canonical website.
