@@ -4337,3 +4337,20 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .pkg-detail .flyer-header-banner{background:var(--ox-charcoal)}
 .pkg-detail .flyer-header-banner>img{width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;object-position:center;background:var(--ox-charcoal)}
 .pkg-detail .pkg-media img{aspect-ratio:3/2;object-fit:contain;object-position:center;background:var(--ox-charcoal)}
+
+/* Tabel artikel proporsional + Baca Juga tengah (2026-12-21) */
+.art-body .art-tablewrap{width:100%;max-width:100%;overflow-x:auto;margin:1.4rem 0;border:1px solid var(--ox-line);border-radius:14px;background:var(--ox-charcoal)}
+.art-body .art-table{width:100%;min-width:480px;border-collapse:collapse;font-size:.98rem;line-height:1.55}
+.art-body .art-table th{background:var(--ox-elev);color:var(--ox-text);font-family:var(--ox-head);font-weight:800;text-align:left;vertical-align:top;padding:.85rem 1rem;border-bottom:1px solid var(--ox-line);overflow-wrap:break-word}
+.art-body .art-table td{padding:.85rem 1rem;border-top:1px solid var(--ox-line);color:var(--ox-text2);vertical-align:top;overflow-wrap:break-word}
+.art-body .art-table tbody tr:nth-child(even){background:rgba(255,255,255,.025)}
+.art-body .art-baca{margin:2.2rem 0}
+@media (max-width:575.98px){
+  .art-body .art-table{min-width:420px;font-size:.9rem}
+  .art-body .art-table th,.art-body .art-table td{padding:.65rem .75rem}
+}
+@media (max-width:575.98px){
+  .art-body .art-tablewrap{overflow-x:visible}
+  .art-body .art-table{min-width:0;table-layout:fixed;font-size:.86rem;line-height:1.45}
+  .art-body .art-table th,.art-body .art-table td{padding:.6rem .55rem;overflow-wrap:anywhere}
+}
