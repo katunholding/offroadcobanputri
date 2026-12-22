@@ -3812,7 +3812,7 @@ section .row:has(>.col-md-6.col-xl-3){grid-template-columns:repeat(4,minmax(0,1f
 .pkg-mini-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .pkg-mini-card{margin:0;min-width:0;background:var(--ox-elev);border:1px solid var(--ox-line);border-radius:14px;overflow:hidden}
 .pkg-mini-card a{display:block}
-.pkg-mini-card img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.pkg-mini-card img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;object-position:center;background:var(--ox-charcoal)}
 .pkg-mini-card figcaption{padding:.8rem 1rem;color:var(--ox-text2);font-size:.9rem;line-height:1.45}
 @media(max-width:767.98px){
   .pkg-mini-grid{grid-template-columns:minmax(0,1fr);gap:16px}
@@ -4354,3 +4354,10 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
   .art-body .art-table{min-width:0;table-layout:fixed;font-size:.86rem;line-height:1.45}
   .art-body .art-table th,.art-body .art-table td{padding:.6rem .55rem;overflow-wrap:anywhere}
 }
+
+/* Homepage collage (section tentang): owner images shown whole, no crop.
+   Top two are 3:2, wide bottom is 16:9; grid structure unchanged. */
+.collage .media{aspect-ratio:3/2;background:var(--ox-charcoal)}
+.collage .wide .media{aspect-ratio:16/9}
+.collage .media>img{width:100%;height:100%;object-fit:contain;object-position:center;background:var(--ox-charcoal)}
+@media (max-width:991.98px){.collage .media{aspect-ratio:3/2}.collage .wide .media{aspect-ratio:16/9}}
